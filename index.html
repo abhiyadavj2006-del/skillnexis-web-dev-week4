@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhi Yadav — Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#">Abhi<span>Yadav</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">☀️</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-kicker">Full Stack Web Developer</p>
+      <h1>Hi, I'm Abhi Yadav</h1>
+      <p class="hero-role">I build <span id="typed"></span><span class="cursor">|</span></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="https://github.com/abhiyadavj2006-del" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>BTech CSE student from Lucknow building student-focused platforms like HackathonRivals and competing in hackathons across India. This website is my Skill Nexis Week 4 final project — HTML, CSS and JavaScript combined.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div id="skill-bars"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="api">API</button>
+      </div>
+      <div id="project-grid" class="card-grid"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label>Name <input type="text" id="cf-name" required></label>
+        <label>Email <input type="email" id="cf-email" required></label>
+        <label>Message <textarea id="cf-message" rows="4" required></textarea></label>
+        <p id="cf-status" class="cf-status"></p>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Abhi Yadav · Skill Nexis Web Development — Week 4 Final Project</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
